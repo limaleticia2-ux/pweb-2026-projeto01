@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block content %}
+
+<h1>Equipe</h1>
+
+{% for jogadora in jogadoras %}
+
+<div class="card">
+
+    <img src="{% static jogadora.foto %}">
+
+    <h2>{{ jogadora.nome }}</h2>
+
+    <p><strong>Idade:</strong> {{ jogadora.idade }}</p>
+
+    <p><strong>Posição:</strong> {{ jogadora.posicao }}</p>
+
+    <p><strong>Local de nascimento:</strong> {{ jogadora.nascimento }}</p>
+
+</div>
+
+{% endfor %}
+
+{% endblock %}
