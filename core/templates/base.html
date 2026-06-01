@@ -1,88 +1,127 @@
 {% load static %}
+
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{{ site.titulo }}</title>
 
     <style>
 
         body{
             margin:0;
-            font-family:Arial;
-            background:#f4f4f4;
+            font-family: Arial, sans-serif;
+            background-color:#e8f5e9;
         }
 
         header{
-            background:#ff1493;
+            background-color:#009c3b;
             padding:20px;
+            text-align:center;
         }
 
         nav a{
-            color:white;
-            margin-right:20px;
+            color:#ffdf00;
             text-decoration:none;
+            margin:0 15px;
+            font-size:22px;
             font-weight:bold;
         }
 
+        nav a:hover{
+            color:white;
+        }
+
         .container{
+            width:90%;
+            margin:auto;
             padding:20px;
         }
 
         .card{
             background:white;
-            padding:20px;
-            margin-bottom:20px;
-            border-radius:10px;
+            padding:25px;
+            margin-bottom:25px;
+            border-radius:15px;
+            border-left:8px solid #002776;
+            box-shadow:0 2px 8px rgba(0,0,0,0.15);
+        }
+
+        h1{
+            color:#002776;
+            text-align:center;
+            font-size:42px;
+        }
+
+        h2{
+            color:#009c3b;
+            font-size:30px;
+        }
+
+        p{
+            font-size:22px;
+            line-height:1.8;
         }
 
         img{
-            width:200px;
-            border-radius:10px;
+            max-width:100%;
+            border-radius:12px;
+            display:block;
+            margin:auto;
         }
 
         footer{
-            background:#111;
+            background:#002776;
             color:white;
             text-align:center;
-            padding:15px;
+            padding:20px;
             margin-top:20px;
         }
 
-    </style>
+        .devs{
+            display:flex;
+            justify-content:center;
+            gap:50px;
+            flex-wrap:wrap;
+        }
 
+        .dev-card{
+            text-align:center;
+        }
+
+        .dev-card img{
+            width:180px;
+            height:180px;
+            object-fit:cover;
+            border-radius:50%;
+            border:4px solid #ffdf00;
+        }
+
+    </style>
 </head>
+
 <body>
 
 <header>
-
     <nav>
         <a href="/">Início</a>
         <a href="/equipe/">Equipe</a>
         <a href="/sobre/">Sobre</a>
     </nav>
-
 </header>
 
 <div class="container">
-
     {% block content %}
     {% endblock %}
-
 </div>
 
 <footer>
-<footer>
-
     <p>© {{ site.ano }} - {{ site.titulo }}</p>
-
     <p>
-        Desenvolvido por Letícia Lima e Clara Francelino
+        Desenvolvido por Letícia da Silva Lima e Clara
         para a disciplina de Programação Web.
     </p>
-
-</footer>
-
 </footer>
 
 </body>

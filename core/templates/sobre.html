@@ -1,48 +1,55 @@
 {% extends 'base.html' %}
+{% load static %}
 
 {% block content %}
 
 <div class="card">
 
-    <h1>Sobre o Site</h1>
+    <h1>Sobre o Projeto</h1>
 
     <p>
-        Este site foi desenvolvido como atividade da disciplina
-        de Programação Web.
+        Este site foi desenvolvido como atividade da disciplina de
+        Programação Web utilizando Django, HTML e CSS.
     </p>
 
     <p>
-        O objetivo do projeto é apresentar informações sobre
-        a Seleção Brasileira Feminina de Futsal utilizando
-        Django, HTML e CSS.
+        O objetivo do projeto é apresentar informações sobre a
+        Seleção Brasileira Feminina de Futsal, destacando sua história,
+        importância para o esporte nacional e algumas das atletas que
+        representam o Brasil em competições nacionais e internacionais.
     </p>
 
     <p>
-        O sistema foi construído com páginas dinâmicas,
-        utilizando templates e dicionários nas views,
+        A equipe brasileira é reconhecida mundialmente pela qualidade
+        técnica de suas jogadoras e por suas conquistas ao longo dos anos,
+        sendo uma referência para o futsal feminino.
+    </p>
+
+    <p>
+        O sistema foi desenvolvido utilizando templates, dicionários nas
+        views e um template base compartilhado entre todas as páginas,
         conforme solicitado na atividade.
     </p>
 
-    <p>
-        A página inicial apresenta informações gerais sobre
-        a seleção brasileira, enquanto a página de equipe
-        mostra dados das atletas como idade, posição e local
-        de nascimento.
-    </p>
+</div>
 
-    <p>
-        O projeto também utiliza um template base com menu
-        global e footer presentes em todas as páginas do site.
-    </p>
+<div class="card">
 
-    <p>
-        Desenvolvido por:
-        Letícia da Silva Lima e Clara.
-    </p>
+    <h1>Desenvolvedoras</h1>
 
-    <p>
-        Projeto acadêmico - 2026.
-    </p>
+    <div class="devs">
+
+        <div class="dev-card">
+            <img src="{% static 'img/leticia.jpg' %}">
+            <h2>Letícia da Silva Lima</h2>
+        </div>
+
+        <div class="dev-card">
+            <img src="{% static 'img/clara.jpg' %}">
+            <h2>Clara</h2>
+        </div>
+
+    </div>
 
 </div>
 
