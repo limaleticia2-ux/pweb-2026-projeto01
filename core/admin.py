@@ -1,3 +1,5 @@
 from django.contrib import admin
+from .models import InformacoesSite, Jogadora
 
-# Register your models here.
+admin.site.register(InformacoesSite)
+admin.site.register(Jogadora)
